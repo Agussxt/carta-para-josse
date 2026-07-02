@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta para Josselyn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor de pétalos cayendo -->
+    <div class="petals-container" id="petalsContainer"></div>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <!-- Sección del sobre (estado inicial) -->
+        <div class="envelope-section" id="envelopeSection">
+            <div class="envelope" id="envelope">
+                <!-- Solapa frontal del sobre -->
+                <div class="envelope-flap"></div>
+                <!-- Cuerpo del sobre -->
+                <div class="envelope-body">
+                    <div class="envelope-text">para Josselyn</div>
+                </div>
+            </div>
+            <!-- Texto de instrucción -->
+            <p class="instruction-text" id="instructionText">Haz click para abrir la carta</p>
+        </div>
+
+        <!-- Sección de la carta (oculta inicialmente) -->
+        <div class="card-section" id="cardSection">
+            <!-- Contenedor de la carta con efecto glassmorphism -->
+            <div class="card-wrapper">
+                <div class="card" id="card">
+                    <!-- Encabezado de la carta -->
+                    <div class="card-header">
+                        <span class="card-date" id="cardDate"></span>
+                        <h1 class="card-title">✦ Carta especial ✦</h1>
+                    </div>
+
+                    <!-- Contenido editable de la carta -->
+                    <div class="card-content">
+                        <div class="card-message" id="cardMessage" contenteditable="true">
+                            Querida Josselyn,
+
+                            En este momento especial quería expresarte todo lo que sientes en mi corazón. Tu presencia ilumina mis días con alegría y esperanza.
+
+                            Cada momento contigo es un tesoro invaluable. Tu sonrisa, tu risa, tu manera de ver el mundo... todo en ti es hermoso y especial.
+
+                            Te deseo que siempre encuentres la paz en tu corazón y que cada día sea tan hermoso como lo eres tú.
+
+                            Con todo mi cariño,
+                            ✦ Alguien especial ✦
+                        </div>
+                    </div>
+
+                    <!-- Decoración de la carta -->
+                    <div class="card-decoration">
+                        ♦ ♦ ♦
+                    </div>
+
+                    <!-- Botón para cerrar la carta -->
+                    <button class="close-btn" id="closeBtn">Cerrar carta</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
